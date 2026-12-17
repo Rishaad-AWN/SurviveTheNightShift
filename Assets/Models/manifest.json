@@ -1,0 +1,1204 @@
+{
+  "Bollard": {
+    "min": [
+      -0.3700000047683716,
+      -0.3518909215927124,
+      0.0
+    ],
+    "max": [
+      0.3700000047683716,
+      0.3518909215927124,
+      3.0999999046325684
+    ],
+    "tris": 76
+  },
+  "Boxes": {
+    "min": [
+      -1.1188024282455444,
+      -1.129732608795166,
+      0.0
+    ],
+    "max": [
+      1.2188024520874023,
+      1.129732608795166,
+      5.0
+    ],
+    "tris": 36
+  },
+  "Car": {
+    "min": [
+      -3.75,
+      -6.75,
+      -0.30000001192092896
+    ],
+    "max": [
+      3.75,
+      6.75,
+      4.699999809265137
+    ],
+    "tris": 698
+  },
+  "Counter": {
+    "min": [
+      -5.099999904632568,
+      -2.0,
+      0.0
+    ],
+    "max": [
+      5.099999904632568,
+      1.600000023841858,
+      3.299999952316284
+    ],
+    "tris": 348
+  },
+  "Desk": {
+    "min": [
+      -2.3499999046325684,
+      -1.7000000476837158,
+      0.0
+    ],
+    "max": [
+      2.3499999046325684,
+      1.7000000476837158,
+      5.300000190734863
+    ],
+    "tris": 144
+  },
+  "Dumpster": {
+    "min": [
+      -3.299999952316284,
+      -2.049999952316284,
+      0.0
+    ],
+    "max": [
+      3.299999952316284,
+      2.0,
+      4.400000095367432
+    ],
+    "tris": 564
+  },
+  "Fridge": {
+    "min": [
+      -3.0,
+      -1.5499999523162842,
+      0.0
+    ],
+    "max": [
+      3.0,
+      1.350000023841858,
+      7.199999809265137
+    ],
+    "tris": 13072
+  },
+  "IceFreezer": {
+    "min": [
+      -1.899999976158142,
+      -1.600000023841858,
+      0.0
+    ],
+    "max": [
+      1.899999976158142,
+      1.4500000476837158,
+      6.0
+    ],
+    "tris": 118
+  },
+  "LightHousing": {
+    "min": [
+      -3.200000047683716,
+      -1.0,
+      0.0
+    ],
+    "max": [
+      3.200000047683716,
+      1.0,
+      0.5
+    ],
+    "tris": 40
+  },
+  "MopBucket": {
+    "min": [
+      -0.8399999737739563,
+      -1.0499999523162842,
+      0.0
+    ],
+    "max": [
+      0.8399999737739563,
+      1.0499999523162842,
+      5.199999809265137
+    ],
+    "tris": 104
+  },
+  "Phone": {
+    "min": [
+      -0.6499999761581421,
+      -0.6000000238418579,
+      0.0
+    ],
+    "max": [
+      0.6499999761581421,
+      0.6000000238418579,
+      0.8199999928474426
+    ],
+    "tris": 50
+  },
+  "Register": {
+    "min": [
+      -0.875,
+      -1.2999999523162842,
+      0.0
+    ],
+    "max": [
+      0.875,
+      1.25,
+      1.899999976158142
+    ],
+    "tris": 70
+  },
+  "ShelfA": {
+    "min": [
+      -3.299999952316284,
+      -0.800000011920929,
+      0.0
+    ],
+    "max": [
+      3.299999952316284,
+      0.800000011920929,
+      6.400000095367432
+    ],
+    "tris": 4110
+  },
+  "ShelfB": {
+    "min": [
+      -3.299999952316284,
+      -0.800000011920929,
+      0.0
+    ],
+    "max": [
+      3.299999952316284,
+      0.800000011920929,
+      6.400000095367432
+    ],
+    "tris": 4370
+  },
+  "Sink": {
+    "min": [
+      -1.25,
+      -0.949999988079071,
+      0.0
+    ],
+    "max": [
+      1.25,
+      0.949999988079071,
+      2.5199999809265137
+    ],
+    "tris": 142
+  },
+  "StorageRack": {
+    "min": [
+      -3.950000047683716,
+      -0.75,
+      0.0
+    ],
+    "max": [
+      4.566140174865723,
+      0.75,
+      7.0
+    ],
+    "tris": 218
+  },
+  "StreetLamp": {
+    "min": [
+      -0.75,
+      -5.900000095367432,
+      0.0
+    ],
+    "max": [
+      0.75,
+      0.550000011920929,
+      17.700000762939453
+    ],
+    "tris": 76
+  },
+  "Toilet": {
+    "min": [
+      -0.9200000166893005,
+      -1.4160138368606567,
+      0.0
+    ],
+    "max": [
+      0.9200000166893005,
+      1.649999976158142,
+      3.450000047683716
+    ],
+    "tris": 236
+  },
+  "TrashCan": {
+    "min": [
+      -0.9800000190734863,
+      -0.9554293751716614,
+      0.0
+    ],
+    "max": [
+      0.9800000190734863,
+      0.9554293751716614,
+      2.799999952316284
+    ],
+    "tris": 188
+  },
+  "WetFloorSign": {
+    "min": [
+      -0.6000000238418579,
+      -0.5,
+      0.0
+    ],
+    "max": [
+      0.6000000238418579,
+      0.5,
+      2.4000000953674316
+    ],
+    "tris": 18
+  },
+  "week4": {
+    "Monster333": {
+      "M333_Torso": {
+        "min": [
+          -1.6576,
+          -1.335,
+          1.1276
+        ],
+        "max": [
+          1.5636,
+          1.388,
+          8.02
+        ],
+        "pivot": [
+          0.0,
+          -0.22,
+          5.5
+        ],
+        "tris": 806
+      },
+      "M333_Head": {
+        "min": [
+          -1.4352,
+          -1.8481,
+          7.45
+        ],
+        "max": [
+          1.2879,
+          0.7337,
+          9.54
+        ],
+        "pivot": [
+          0.0,
+          -0.52,
+          7.7
+        ],
+        "tris": 540
+      },
+      "M333_LeftArm": {
+        "min": [
+          -1.509,
+          -1.405,
+          2.32
+        ],
+        "max": [
+          -0.574,
+          -0.02,
+          7.1
+        ],
+        "pivot": [
+          -1.05,
+          -0.34,
+          6.88
+        ],
+        "tris": 452
+      },
+      "M333_RightArm": {
+        "min": [
+          0.574,
+          -1.405,
+          2.32
+        ],
+        "max": [
+          1.509,
+          -0.02,
+          7.1
+        ],
+        "pivot": [
+          1.05,
+          -0.34,
+          6.88
+        ],
+        "tris": 452
+      },
+      "M333_LeftLeg": {
+        "min": [
+          -0.8012,
+          -0.86,
+          0.0
+        ],
+        "max": [
+          -0.1188,
+          0.32,
+          4.3
+        ],
+        "pivot": [
+          -0.46,
+          -0.02,
+          4.25
+        ],
+        "tris": 168
+      },
+      "M333_RightLeg": {
+        "min": [
+          0.1188,
+          -0.86,
+          0.0
+        ],
+        "max": [
+          0.8012,
+          0.32,
+          4.3
+        ],
+        "pivot": [
+          0.46,
+          -0.02,
+          4.25
+        ],
+        "tris": 168
+      }
+    },
+    "Aisle4Thing": {
+      "A4_Torso": {
+        "min": [
+          -0.8339,
+          -0.6939,
+          3.76
+        ],
+        "max": [
+          0.8339,
+          0.4859,
+          7.7436
+        ],
+        "pivot": [
+          0.0,
+          -0.15,
+          5.6
+        ],
+        "tris": 468
+      },
+      "A4_Head": {
+        "min": [
+          -0.45,
+          -1.02,
+          7.55
+        ],
+        "max": [
+          0.45,
+          -0.04,
+          9.64
+        ],
+        "pivot": [
+          0.0,
+          -0.45,
+          7.8
+        ],
+        "tris": 288
+      },
+      "A4_LeftArm": {
+        "min": [
+          -1.0848,
+          -0.8625,
+          1.02
+        ],
+        "max": [
+          -0.407,
+          -0.02,
+          6.86
+        ],
+        "pivot": [
+          -0.78,
+          -0.22,
+          6.72
+        ],
+        "tris": 284
+      },
+      "A4_RightArm": {
+        "min": [
+          0.407,
+          -0.8625,
+          1.02
+        ],
+        "max": [
+          1.0848,
+          -0.02,
+          6.86
+        ],
+        "pivot": [
+          0.78,
+          -0.22,
+          6.72
+        ],
+        "tris": 284
+      },
+      "A4_LeftLeg": {
+        "min": [
+          -0.51,
+          -0.35,
+          0.0
+        ],
+        "max": [
+          -0.09,
+          0.23,
+          4.22
+        ],
+        "pivot": [
+          -0.3,
+          0.02,
+          4.15
+        ],
+        "tris": 96
+      },
+      "A4_RightLeg": {
+        "min": [
+          0.09,
+          -0.35,
+          0.0
+        ],
+        "max": [
+          0.51,
+          0.23,
+          4.22
+        ],
+        "pivot": [
+          0.3,
+          0.02,
+          4.15
+        ],
+        "tris": 96
+      }
+    },
+    "DoorLatch_Body": {
+      "DoorLatch_Body": {
+        "min": [
+          -0.75,
+          -0.22,
+          -0.35
+        ],
+        "max": [
+          0.75,
+          0.02,
+          0.35
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tris": 168
+      }
+    },
+    "DoorLatch_Bolt": {
+      "DoorLatch_Bolt": {
+        "min": [
+          -0.42,
+          -0.4,
+          -0.25
+        ],
+        "max": [
+          0.68,
+          -0.065,
+          0.08
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tris": 80
+      }
+    },
+    "DoorChime": {
+      "DoorChime": {
+        "min": [
+          -0.34,
+          -0.58,
+          -0.28
+        ],
+        "max": [
+          0.34,
+          0.1,
+          0.55
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tris": 408
+      }
+    },
+    "SecurityCam": {
+      "SecurityCam": {
+        "min": [
+          -0.28,
+          -0.6044,
+          -0.5316
+        ],
+        "max": [
+          0.28,
+          0.68,
+          0.24
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tris": 136
+      }
+    },
+    "Flashlight": {
+      "Flashlight": {
+        "min": [
+          -0.258,
+          -0.8,
+          -0.258
+        ],
+        "max": [
+          0.258,
+          0.76,
+          0.258
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tris": 840,
+        "asset_id": 75385091349607,
+        "mesh_id": "rbxassetid://106377078315960",
+        "texture_id": "rbxassetid://91981945891360"
+      }
+    }
+  },
+  "batch1": {
+    "GasCanopy": {
+      "file": "GasCanopy.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 304,
+      "min": [
+        -14.2,
+        -8.2,
+        0.0
+      ],
+      "max": [
+        14.2,
+        8.2,
+        15.05
+      ],
+      "dims": [
+        28.4,
+        16.4,
+        15.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 127871175786245,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "GasPump": {
+      "file": "GasPump.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 666,
+      "min": [
+        -1.935,
+        -1.04,
+        0.0
+      ],
+      "max": [
+        1.61,
+        1.04,
+        6.55
+      ],
+      "dims": [
+        3.61,
+        2.08,
+        6.55
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 85924139691076,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "FuseBox_Body": {
+      "file": "FuseBox_Body.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 590,
+      "min": [
+        -1.32,
+        -0.82,
+        -2.35
+      ],
+      "max": [
+        1.42,
+        0.0,
+        2.35
+      ],
+      "dims": [
+        2.74,
+        0.82,
+        4.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 98966464961427,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "FuseBox_Door": {
+      "file": "FuseBox_Door.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 80,
+      "min": [
+        -0.06,
+        -0.22,
+        -1.42
+      ],
+      "max": [
+        2.24,
+        0.0,
+        1.42
+      ],
+      "dims": [
+        2.3,
+        0.22,
+        2.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "FuseBox_Body",
+      "closed_offset_blender": [
+        -1.11,
+        -0.82,
+        0.0
+      ],
+      "hinge_axis_blender": "Z",
+      "asset_id": 71292705032833,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "FuseBox_Lever": {
+      "file": "FuseBox_Lever.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 52,
+      "min": [
+        -0.06,
+        -0.86,
+        -0.11
+      ],
+      "max": [
+        0.44,
+        0.11,
+        0.11
+      ],
+      "dims": [
+        0.5,
+        0.94,
+        0.22
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "FuseBox_Body",
+      "closed_offset_blender": [
+        1.4,
+        -0.41,
+        0.45
+      ],
+      "pivot_axis_blender": "X",
+      "asset_id": 111362682904924,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "MetalBackDoor_Frame": {
+      "file": "MetalBackDoor_Frame.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 180,
+      "min": [
+        -2.55,
+        -0.62,
+        0.0
+      ],
+      "max": [
+        2.55,
+        0.62,
+        8.55
+      ],
+      "dims": [
+        5.1,
+        1.28,
+        8.55
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 114426144974035,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "MetalBackDoor_Leaf": {
+      "file": "MetalBackDoor_Leaf.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 136,
+      "min": [
+        -0.085,
+        -0.465,
+        0.18
+      ],
+      "max": [
+        4.24,
+        0.45,
+        8.0131
+      ],
+      "dims": [
+        4.26,
+        0.915,
+        7.83
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "MetalBackDoor_Frame",
+      "closed_offset_blender": [
+        -2.13,
+        0.0,
+        0.0
+      ],
+      "hinge_axis_blender": "Z",
+      "asset_id": 102841772146812,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "WallPackLight": {
+      "file": "WallPackLight.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 142,
+      "min": [
+        -0.92,
+        -1.14,
+        -0.58
+      ],
+      "max": [
+        0.92,
+        0.0,
+        0.86
+      ],
+      "dims": [
+        1.84,
+        1.14,
+        1.48
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 112412689209570,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "ACUnit": {
+      "file": "ACUnit.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 576,
+      "min": [
+        -2.74,
+        -1.64,
+        0.0
+      ],
+      "max": [
+        2.22,
+        1.64,
+        3.5017
+      ],
+      "dims": [
+        4.99,
+        3.28,
+        3.5
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 85294899323172,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "TallShelf": {
+      "file": "TallShelf.fbx",
+      "atlas": "store_atlas.png",
+      "tris": 16726,
+      "min": [
+        -5.04,
+        -1.45,
+        0.0
+      ],
+      "max": [
+        5.04,
+        1.45,
+        7.8
+      ],
+      "dims": [
+        10.08,
+        2.928,
+        7.8
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 115575499273572,
+      "texture_id": "rbxassetid://93443494302962"
+    },
+    "StoragePallet": {
+      "file": "StoragePallet.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 360,
+      "min": [
+        -2.05,
+        -2.07,
+        0.0
+      ],
+      "max": [
+        2.05,
+        2.07,
+        4.7
+      ],
+      "dims": [
+        4.1,
+        4.14,
+        4.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 136861311587538,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "CoolerRack": {
+      "file": "CoolerRack.fbx",
+      "atlas": "store_atlas.png",
+      "tris": 11451,
+      "min": [
+        -3.8,
+        -1.11,
+        0.0
+      ],
+      "max": [
+        3.8,
+        0.75,
+        8.4
+      ],
+      "dims": [
+        7.6,
+        1.86,
+        8.4
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 80780108337953,
+      "texture_id": "rbxassetid://93443494302962"
+    },
+    "PineTree_A": {
+      "file": "PineTree_A.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 376,
+      "min": [
+        -5.8963,
+        -5.1999,
+        0.0
+      ],
+      "max": [
+        4.3054,
+        5.0975,
+        18.4
+      ],
+      "dims": [
+        10.733,
+        9.893,
+        18.4
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 132803554531675,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "PineTree_B": {
+      "file": "PineTree_B.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 376,
+      "min": [
+        -5.1569,
+        -6.078,
+        0.0
+      ],
+      "max": [
+        5.7634,
+        5.9811,
+        22.36
+      ],
+      "dims": [
+        11.346,
+        11.753,
+        22.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 92611293478277,
+      "texture_id": "rbxassetid://81957153129058"
+    },
+    "PineTree_C": {
+      "file": "PineTree_C.fbx",
+      "atlas": "batch1_atlas.png",
+      "tris": 376,
+      "min": [
+        -4.7574,
+        -4.1127,
+        0.0
+      ],
+      "max": [
+        4.0112,
+        4.573,
+        16.2
+      ],
+      "dims": [
+        9.215,
+        8.663,
+        16.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "asset_id": 84644117934559,
+      "texture_id": "rbxassetid://81957153129058"
+    }
+  },
+  "batch1_atlases": {
+    "batch1_atlas": {
+      "decal_id": 100760618797204,
+      "texture_id": "rbxassetid://81957153129058",
+      "resolution": "1024x1024"
+    },
+    "store_atlas": {
+      "texture_id": "rbxassetid://93443494302962",
+      "resolution": "2048x2048"
+    }
+  },
+  "batch2_fixes": {
+    "TallShelf_Empty": {
+      "file": "TallShelf_Empty.fbx",
+      "atlas": "store_atlas.png",
+      "texture_id": "rbxassetid://93443494302962",
+      "asset_id": 128894255473484,
+      "dims": [
+        10.08,
+        2.928,
+        7.8
+      ],
+      "roblox_size": [
+        10.08,
+        7.8,
+        2.928
+      ]
+    },
+    "TallShelf_Stock": {
+      "file": "TallShelf_Stock.fbx",
+      "atlas": "store_atlas.png",
+      "texture_id": "rbxassetid://93443494302962",
+      "asset_id": 102126369558424,
+      "dims": [
+        10.08,
+        2.928,
+        7.8
+      ],
+      "roblox_size": [
+        10.08,
+        7.8,
+        2.928
+      ]
+    },
+    "ShelfAisle4_Broken": {
+      "file": "ShelfAisle4_Broken.fbx",
+      "atlas": "store_atlas.png",
+      "texture_id": "rbxassetid://93443494302962",
+      "asset_id": 120019620579566,
+      "dims": [
+        6.6,
+        1.6,
+        6.4
+      ],
+      "roblox_size": [
+        6.6,
+        6.4,
+        1.6
+      ]
+    }
+  },
+  "blast_fuse_pack": {
+    "atlas": "blast_fuse_atlas.png",
+    "texture_id": "rbxassetid://119452751257767",
+    "BlastDoor": {
+      "file": "BlastDoor.fbx",
+      "asset_id": 79701503415765,
+      "parts": [
+        "BlastDoor_Frame",
+        "BlastDoor_LeafUpper",
+        "BlastDoor_LeafLower",
+        "BlastDoor_Control"
+      ]
+    },
+    "SpareFuse": {
+      "file": "SpareFuse.fbx",
+      "asset_id": 112132882294670
+    },
+    "FuseCabinet": {
+      "file": "FuseCabinet.fbx",
+      "asset_id": 94970345717690
+    }
+  },
+  "horror_v4_pack": {
+    "atlas": "horror_v4_atlas.png",
+    "decal_id": 131292250126943,
+    "texture_id": "rbxassetid://111891701508424",
+    "BackroomEntity": {
+      "file": "BackroomEntity_v4.fbx",
+      "asset_id": 108453170237395,
+      "scale": 1.12
+    },
+    "Monster333": {
+      "file": "Monster333_v4.fbx",
+      "asset_id": 132488240365559,
+      "scale": 1.10
+    },
+    "Aisle4Thing": {
+      "file": "Aisle4Thing_v4.fbx",
+      "asset_id": 111357971582629,
+      "scale": 1.14
+    },
+    "DigitalClock": {
+      "file": "DigitalClock_v4.fbx",
+      "asset_id": 121504019397899,
+      "counter_scale": 0.92,
+      "carry_scale": 0.56
+    }
+  },
+  "horror_v5_pack": {
+    "atlas": "horror_v5_atlas.png",
+    "decal_id": 110812244217123,
+    "texture_id": "rbxassetid://94559582961410",
+    "face_decals_v5": {
+      "Smiler": {
+        "decal_id": 98577272835536,
+        "texture_id": "rbxassetid://138575414384864"
+      },
+      "ExactChange": {
+        "decal_id": 93978088431669,
+        "texture_id": "rbxassetid://109862318347179"
+      },
+      "Echo": {
+        "decal_id": 76580347833678,
+        "texture_id": "rbxassetid://96156278306992"
+      },
+      "Faceless": {
+        "decal_id": 76943506116682,
+        "texture_id": "rbxassetid://132400336664015"
+      }
+    },
+    "BackroomEntity": {
+      "file": "_exp_BackroomEntity_v5.fbx",
+      "asset_id": 127806421480956,
+      "scale": 1.12
+    },
+    "Monster333": {
+      "file": "_exp_Monster333_v5.fbx",
+      "asset_id": 98577708077628,
+      "scale": 1.1
+    },
+    "Aisle4Thing": {
+      "file": "_exp_Aisle4Thing_v5.fbx",
+      "asset_id": 84077490313243,
+      "scale": 1.14
+    },
+    "Flashlight": {
+      "file": "_exp_Flashlight_v5.fbx",
+      "asset_id": 85475196570877,
+      "scale": 0.92
+    },
+    "OtherSmiler": {
+      "file": "_exp_OtherSmiler_v5.fbx",
+      "asset_id": 85456423811037
+    },
+    "OtherExact": {
+      "file": "_exp_OtherExact_v5.fbx",
+      "asset_id": 81902382467554
+    },
+    "OtherEcho": {
+      "file": "_exp_OtherEcho_v5.fbx",
+      "asset_id": 104025421457567
+    },
+    "OtherFaceless": {
+      "file": "_exp_OtherFaceless_v5.fbx",
+      "asset_id": 90118700644432
+    },
+    "OtherHands": {
+      "file": "_exp_OtherHands_v5.fbx",
+      "asset_id": 92112207841880
+    }
+  },
+  "counter_register_v2_pack": {
+    "atlas": "counter_register_atlas.png",
+    "decal_id": 126379671932493,
+    "texture_id": "rbxassetid://74699076716366",
+    "Counter_V2": {
+      "file": "_exp_Counter_V2.fbx",
+      "asset_id": 129902215850462,
+      "size": [10.20, 3.30, 3.60],
+      "center": [-21.00, 1.85, 17.50]
+    },
+    "Register_V2": {
+      "file": "_exp_Register_V2.fbx",
+      "asset_id": 107787777282994,
+      "size": [3.56, 1.94, 1.99],
+      "center": [-20.46, 4.47, 17.80]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+local m=game:GetObjects("rbxassetid://74817970152357")[1] m.Name="BL_ShelfA" m.Parent=workspace return "ok"

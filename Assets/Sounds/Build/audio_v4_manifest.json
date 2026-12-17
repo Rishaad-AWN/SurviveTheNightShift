@@ -1,0 +1,39 @@
+{
+  "asset_id": 131646769496783,
+  "sound_id": "rbxassetid://131646769496783",
+  "sample_rate": 22050,
+  "slices": {
+    "jumpscare_main": [
+      0.0,
+      2.35
+    ],
+    "jumpscare_heavy": [
+      2.7,
+      5.2499
+    ],
+    "jumpscare_other": [
+      5.5999,
+      7.8499
+    ],
+    "stare_dread": [
+      8.1999,
+      10.5999
+    ],
+    "heartbeat_deep": [
+      10.9498,
+      11.6698
+    ],
+    "flash_click": [
+      12.0198,
+      12.1798
+    ],
+    "prowler_snarl": [
+      12.5298,
+      14.0798
+    ],
+    "step_stalker": [
+      14.4298,
+      14.7898
+    ]
+  }
+}

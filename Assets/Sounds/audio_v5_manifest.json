@@ -1,0 +1,29 @@
+{
+  "sample_rate": 48000,
+  "slices": {
+    "crouch_down": [
+      0.0,
+      0.28
+    ],
+    "crouch_up": [
+      0.63,
+      0.89
+    ],
+    "crouch_step_1": [
+      1.24,
+      1.42
+    ],
+    "crouch_step_2": [
+      1.77,
+      1.95
+    ],
+    "walk_step_1": [
+      2.3,
+      2.49
+    ],
+    "walk_step_2": [
+      2.84,
+      3.03
+    ]
+  }
+}

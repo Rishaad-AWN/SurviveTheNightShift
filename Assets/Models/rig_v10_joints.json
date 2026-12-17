@@ -1,0 +1,248 @@
+{
+ "A4": [
+  {
+   "name": "Waist",
+   "p0": "Pelvis",
+   "p1": "Chest",
+   "pivot": [
+    0.0018,
+    5.45,
+    0.0309
+   ]
+  },
+  {
+   "name": "LowerNeck",
+   "p0": "Chest",
+   "p1": "Neck",
+   "pivot": [
+    0.0075,
+    8.05,
+    -0.2148
+   ]
+  },
+  {
+   "name": "LeftWrist",
+   "p0": "LeftLowerArm",
+   "p1": "LeftHand",
+   "pivot": [
+    -1.1,
+    2.8,
+    -0.2919
+   ]
+  },
+  {
+   "name": "LeftFingers",
+   "p0": "LeftHand",
+   "p1": "LeftFingers",
+   "pivot": [
+    -1.0804,
+    2.0,
+    -0.4063
+   ]
+  },
+  {
+   "name": "LeftAnkle",
+   "p0": "LeftLowerLeg",
+   "p1": "LeftFoot",
+   "pivot": [
+    -0.5,
+    0.41,
+    -0.0666
+   ]
+  },
+  {
+   "name": "LeftToes",
+   "p0": "LeftFoot",
+   "p1": "LeftToes",
+   "pivot": [
+    -0.5,
+    0.0582,
+    -0.5589
+   ]
+  },
+  {
+   "name": "RightWrist",
+   "p0": "RightLowerArm",
+   "p1": "RightHand",
+   "pivot": [
+    1.1,
+    2.8,
+    -0.2919
+   ]
+  },
+  {
+   "name": "RightFingers",
+   "p0": "RightHand",
+   "p1": "RightFingers",
+   "pivot": [
+    1.0804,
+    2.0,
+    -0.4063
+   ]
+  },
+  {
+   "name": "RightAnkle",
+   "p0": "RightLowerLeg",
+   "p1": "RightFoot",
+   "pivot": [
+    0.5,
+    0.41,
+    -0.0666
+   ]
+  },
+  {
+   "name": "RightToes",
+   "p0": "RightFoot",
+   "p1": "RightToes",
+   "pivot": [
+    0.5,
+    0.0582,
+    -0.5589
+   ]
+  }
+ ],
+ "M333": [
+  {
+   "name": "Waist",
+   "p0": "Pelvis",
+   "p1": "Chest",
+   "pivot": [
+    0.0135,
+    5.45,
+    -0.0451
+   ]
+  },
+  {
+   "name": "LowerNeck",
+   "p0": "Chest",
+   "p1": "Neck",
+   "pivot": [
+    0.0187,
+    7.5,
+    -0.1123
+   ]
+  },
+  {
+   "name": "LeftWrist",
+   "p0": "LeftLowerArm",
+   "p1": "LeftHand",
+   "pivot": [
+    -1.1,
+    2.67,
+    -0.2883
+   ]
+  },
+  {
+   "name": "LeftFingers",
+   "p0": "LeftHand",
+   "p1": "LeftFingers",
+   "pivot": [
+    -1.0963,
+    1.9,
+    -0.3302
+   ]
+  },
+  {
+   "name": "LeftAnkle",
+   "p0": "LeftLowerLeg",
+   "p1": "LeftFoot",
+   "pivot": [
+    -0.48,
+    0.35,
+    0.0253
+   ]
+  },
+  {
+   "name": "LeftToes",
+   "p0": "LeftFoot",
+   "p1": "LeftToes",
+   "pivot": [
+    -0.48,
+    0.0514,
+    -0.4485
+   ]
+  },
+  {
+   "name": "RightWrist",
+   "p0": "RightLowerArm",
+   "p1": "RightHand",
+   "pivot": [
+    1.1,
+    2.67,
+    -0.2883
+   ]
+  },
+  {
+   "name": "RightFingers",
+   "p0": "RightHand",
+   "p1": "RightFingers",
+   "pivot": [
+    1.0963,
+    1.9,
+    -0.3302
+   ]
+  },
+  {
+   "name": "RightAnkle",
+   "p0": "RightLowerLeg",
+   "p1": "RightFoot",
+   "pivot": [
+    0.48,
+    0.35,
+    0.0253
+   ]
+  },
+  {
+   "name": "RightToes",
+   "p0": "RightFoot",
+   "p1": "RightToes",
+   "pivot": [
+    0.48,
+    0.0514,
+    -0.4485
+   ]
+  }
+ ],
+ "BR": [
+  {
+   "name": "LeftFingers",
+   "p0": "LeftHand",
+   "p1": "LeftFingers",
+   "pivot": [
+    -1.2246,
+    1.9,
+    -0.072
+   ]
+  },
+  {
+   "name": "LeftToes",
+   "p0": "LeftFoot",
+   "p1": "LeftToes",
+   "pivot": [
+    -0.5599,
+    0.0451,
+    -0.4453
+   ]
+  },
+  {
+   "name": "RightFingers",
+   "p0": "RightHand",
+   "p1": "RightFingers",
+   "pivot": [
+    1.2246,
+    1.9,
+    -0.072
+   ]
+  },
+  {
+   "name": "RightToes",
+   "p0": "RightFoot",
+   "p1": "RightToes",
+   "pivot": [
+    0.5599,
+    0.0451,
+    -0.4453
+   ]
+  }
+ ]
+}

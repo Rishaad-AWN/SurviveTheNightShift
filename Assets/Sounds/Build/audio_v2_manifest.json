@@ -1,0 +1,33 @@
+{
+  "sample_rate": 22050,
+  "slices": {
+    "blast_close": [
+      0.0,
+      1.65
+    ],
+    "blast_open": [
+      2.0,
+      1.45
+    ],
+    "blast_overheat": [
+      3.7999,
+      1.6
+    ],
+    "blast_bang": [
+      5.7499,
+      1.1
+    ],
+    "fuse_pickup": [
+      7.1999,
+      0.42
+    ],
+    "fuse_insert": [
+      7.9698,
+      0.9
+    ],
+    "forest_roar": [
+      9.2198,
+      1.85
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "notepad_card": {
+    "file": "ui_notepad_card.png",
+    "size": [512, 640],
+    "sliceCenter": [64, 48, 448, 592],
+    "decalId": "134358629981030",
+    "imageId": "rbxassetid://110751304399526"
+  },
+  "thermal_receipt": {
+    "file": "ui_thermal_receipt.png",
+    "size": [512, 680],
+    "sliceCenter": [48, 64, 464, 616],
+    "decalId": "108619718142250",
+    "imageId": "rbxassetid://96647475865924"
+  },
+  "crt_overlay": {
+    "file": "ui_crt_overlay.png",
+    "size": [1024, 576],
+    "scaleType": "Stretch",
+    "decalId": "113162934607800",
+    "imageId": "rbxassetid://89529958568157"
+  },
+  "dark_tag": {
+    "file": "ui_dark_tag.png",
+    "size": [512, 160],
+    "sliceCenter": [36, 36, 476, 124],
+    "decalId": "73384250421973",
+    "imageId": "rbxassetid://116021721032433"
+  },
+  "ink_stamp": {
+    "file": "ui_ink_stamp.png",
+    "size": [256, 96],
+    "sliceCenter": [20, 20, 236, 76],
+    "decalId": "75371576072370",
+    "imageId": "rbxassetid://78800480793239"
+  }
+}
